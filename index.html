@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zaytouna | Huile d'olive et olives de la ferme</title>
+<meta name="description" content="Huile d'olive vierge et olives de table, directement de la ferme Zaytouna. Commande par WhatsApp.">
+<meta property="og:title" content="Zaytouna, huile d'olive et olives">
+<meta property="og:description" content="Vente directe de la ferme, sans intermédiaire.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1d2a18;--g2:#27381f;--leaf:#6f8a3c;--oil:#c8962a;--stone:#edf0e7;--ink:#222b1c;--line:#cfd6c2;--mut:#54604a;
+--head:'Young Serif',Georgia,serif;--body:'Nunito Sans','Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:400 1.05rem/1.65 var(--body);color:var(--ink);background:var(--stone)}
+[dir=rtl] body{font-family:'Amiri',var(--body);font-size:1.15rem}
+[dir=rtl] .head,[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{font-family:'Amiri',serif;font-weight:700}
+a{color:inherit}:focus-visible{outline:3px solid var(--oil);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+.btn{display:inline-block;padding:.8rem 1.6rem;background:var(--oil);color:var(--g);font:700 1rem var(--body);border:0;border-radius:4px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#dba935}.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.o{background:transparent;color:#fff;border:2px solid #fff;margin-inline-start:.6rem}.btn.o:hover{background:#fff;color:var(--g)}
+h2{font:clamp(2rem,5vw,2.7rem)/1.15 var(--head);margin-bottom:.5rem}
+.sub{color:var(--mut);margin-bottom:2rem;max-width:56ch}
+section{padding:4.5rem 0}
+
+header{position:sticky;top:0;z-index:20;background:var(--g);color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding-top:.7rem;padding-bottom:.7rem}
+.logo{font:1.5rem var(--head);text-decoration:none}
+nav{display:flex;align-items:center;gap:1.1rem;font-weight:600}
+nav a{text-decoration:none}nav a:hover{color:var(--oil)}
+.pill{background:var(--oil);color:var(--g);border:0;padding:.35rem .9rem;border-radius:99px;font:700 .95rem var(--body);cursor:pointer}
+.langs button{background:none;border:0;color:#9fae8d;font:700 .85rem var(--body);cursor:pointer;padding:.2rem .35rem}.langs button[aria-pressed=true]{color:var(--oil)}
+@media(max-width:700px){.hide{display:none}}
+
+.hero{background:linear-gradient(160deg,var(--g),var(--g2));color:#fff;padding:4.5rem 0 3.5rem;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.bottle{max-width:150px;margin:0 auto;order:-1}}
+.ar{font:700 clamp(2.4rem,7vw,3.6rem)/1 'Amiri',serif;color:var(--oil);direction:rtl}
+.hero h1{font:clamp(2.2rem,6vw,3.8rem)/1.1 var(--head);margin:.4rem 0 1rem}
+.hero p{color:#cdd8bb;font-size:1.15rem;max-width:44ch;margin-bottom:1.8rem}
+.stats{display:flex;gap:2.2rem;flex-wrap:wrap;margin-top:3rem;padding-top:1.5rem;border-top:1px solid #3d4f31}
+.stats b{display:block;font:2rem var(--head);color:var(--oil)}.stats span{color:#b9c6a6;font-size:.95rem}
+.fill{transform:translateY(300px);animation:fillup 2.8s cubic-bezier(.3,.7,.3,1) .4s forwards}
+@keyframes fillup{to{transform:translateY(95px)}}
+.wave{animation:sway 3s ease-in-out infinite alternate}@keyframes sway{to{transform:translateX(-14px)}}
+
+.tabs{display:flex;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.tabs button{padding:.45rem 1.1rem;border:2px solid var(--g);background:transparent;font:700 1rem var(--body);cursor:pointer;border-radius:99px}
+.tabs button[aria-pressed=true]{background:var(--g);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:1.2rem}
+.card{background:#fff;padding:1.3rem;border-bottom:4px solid var(--oil);display:grid;gap:.4rem;justify-items:center;text-align:center}
+.card svg{width:72px;height:96px}.card b{font-size:1.05rem;line-height:1.3}.card small{color:var(--mut)}
+.card .pr{font:1.5rem var(--head);color:var(--g)}
+.qty{display:flex;align-items:center;gap:.5rem;margin-top:.3rem}
+.qty button{width:38px;height:38px;border:2px solid var(--g);background:#fff;border-radius:50%;font:700 1.2rem var(--body);cursor:pointer}
+.qty span{min-width:1.8rem;font-weight:700}
+
+#proc{background:var(--g);color:#fff}#proc .sub{color:#b9c6a6}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem}
+.step{border-top:3px solid var(--oil);padding-top:1rem}.step h3{font:1.25rem var(--head);margin-bottom:.3rem}.step p{color:#b9c6a6}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2.2rem}
+.why h3{font:1.3rem var(--head);margin-bottom:.3rem}
+#avis{background:#fff;text-align:center}
+.quote{font:clamp(1.3rem,3vw,1.8rem)/1.4 var(--head);max-width:30ch;margin:0 auto 1rem;min-height:5.5em;transition:opacity .4s}
+.dots{display:flex;gap:.5rem;justify-content:center;margin-top:1.4rem}
+.dots button{width:12px;height:12px;border-radius:50%;border:0;background:var(--line);cursor:pointer}.dots button[aria-current=true]{background:var(--oil)}
+details{border-bottom:1px solid var(--line);padding:1rem 0;max-width:760px}
+summary{font-weight:700;cursor:pointer}details p{margin-top:.6rem;color:var(--mut)}
+footer{background:var(--g);color:#b9c6a6;padding:3rem 0 2rem}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2rem}
+footer h3{font:1.3rem var(--head);color:#fff;margin-bottom:.4rem}.copy{text-align:center;margin-top:2rem;font-size:.9rem}
+
+.ov{position:fixed;inset:0;background:#0008;opacity:0;pointer-events:none;transition:opacity .3s;z-index:30}.ov.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(400px,100%);background:#fff;z-index:31;padding:1.4rem;overflow-y:auto;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column;gap:.7rem}
+[dir=rtl] .drawer{transform:translateX(-100%)}.drawer.on{transform:none!important}
+.drawer h3{font:1.5rem var(--head)}.x{position:absolute;top:.8rem;inset-inline-end:1rem;border:0;background:none;font-size:1.8rem;cursor:pointer}
+.lines li{list-style:none;display:flex;justify-content:space-between;gap:.6rem;padding:.4rem 0;border-bottom:1px dashed var(--line)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--leaf);transition:width .4s}
+.row{display:flex;justify-content:space-between;font-weight:700}
+.drawer label{display:grid;gap:.25rem;font-weight:600}.drawer input[type=text]{padding:.6rem;border:1.5px solid #98a38a;border-radius:4px;font:inherit}
+.mode{display:flex;gap:1rem;flex-wrap:wrap}.mode label{display:flex;gap:.4rem;align-items:center;font-weight:600}
+.err{color:#b3261e;font-weight:700;min-height:1.3em;font-size:.95rem}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fill{transform:translateY(95px)}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bt" viewBox="0 0 120 300"><path fill="currentColor" d="M50 10h20v40c0 12 28 22 28 52v168a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14V102c0-30 28-40 28-52Z"/><rect x="46" y="2" width="28" height="12" rx="3" fill="#3a2f14"/><rect x="32" y="150" width="56" height="70" rx="4" fill="#edf0e7"/><path d="M40 185h40M40 197h28" stroke="#6f8a3c" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="jr" viewBox="0 0 120 300"><rect x="22" y="70" width="76" height="200" rx="16" fill="currentColor"/><rect x="28" y="40" width="64" height="30" rx="6" fill="#3a2f14"/><rect x="32" y="150" width="56" height="60" rx="4" fill="#edf0e7"/><circle cx="45" cy="105" r="9" fill="#fff3"/><circle cx="72" cy="125" r="9" fill="#fff3"/></symbol>
+</svg>
+
+<header><div class="wrap">
+  <a class="logo" href="#top">Zaytouna</a>
+  <nav>
+    <a class="hide" href="#produits" data-t="nav1"></a><a class="hide" href="#proc" data-t="nav2"></a><a class="hide" href="#faq" data-t="nav3"></a>
+    <span class="langs" role="group" aria-label="Langue"><button data-l="fr">FR</button><button data-l="en">EN</button><button data-l="ar">عربي</button></span>
+    <button class="pill" id="openCart"><span data-t="cart"></span> (<span id="count">0</span>)</button>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <div class="ar" lang="ar">زيتونة</div>
+    <h1 data-t="h1"></h1><p data-t="lead"></p>
+    <a class="btn" href="#produits" data-t="cta"></a><a class="btn o" href="#proc" data-t="cta2"></a>
+    <div class="stats">
+      <div><b data-n="30">0</b><span data-t="s1"></span></div>
+      <div><b data-n="4500">0</b><span data-t="s2"></span></div>
+      <div><b data-t="s3a"></b><span data-t="s3"></span></div>
+    </div>
+  </div>
+  <svg class="bottle" viewBox="0 0 120 300" aria-hidden="true">
+    <defs><clipPath id="bc"><path d="M50 10h20v40c0 12 28 22 28 52v168a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14V102c0-30 28-40 28-52Z"/></clipPath>
+    <linearGradient id="og" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b53a"/><stop offset="1" stop-color="#a87a14"/></linearGradient></defs>
+    <path d="M50 10h20v40c0 12 28 22 28 52v168a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14V102c0-30 28-40 28-52Z" fill="#ffffff14" stroke="#ffffff55" stroke-width="2"/>
+    <g clip-path="url(#bc)"><g class="fill"><path class="wave" d="M0 0q15-10 30 0t30 0 30 0 30 0 30 0 30 0V320H0Z" fill="url(#og)"/></g></g>
+    <rect x="46" y="2" width="28" height="12" rx="3" fill="#3a2f14"/>
+    <rect x="32" y="160" width="56" height="70" rx="4" fill="#edf0e7"/><path d="M40 195h40M40 207h28" stroke="#6f8a3c" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+</div></div>
+
+<section id="produits"><div class="wrap">
+  <h2 data-t="pt"></h2><p class="sub" data-t="ps"></p>
+  <div class="tabs" id="tabs"></div><div class="grid" id="grid"></div>
+</div></section>
+
+<section id="proc"><div class="wrap rv">
+  <h2 data-t="prt"></h2><p class="sub" data-t="prs"></p>
+  <div class="steps">
+    <div class="step"><h3 data-t="st1"></h3><p data-t="sd1"></p></div><div class="step"><h3 data-t="st2"></h3><p data-t="sd2"></p></div>
+    <div class="step"><h3 data-t="st3"></h3><p data-t="sd3"></p></div><div class="step"><h3 data-t="st4"></h3><p data-t="sd4"></p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap rv why">
+  <div><h3 data-t="w1"></h3><p data-t="wd1"></p></div><div><h3 data-t="w2"></h3><p data-t="wd2"></p></div><div><h3 data-t="w3"></h3><p data-t="wd3"></p></div>
+</div></section>
+
+<section id="avis"><div class="wrap rv">
+  <h2 data-t="avt"></h2><p class="quote" id="quote" aria-live="polite"></p><div id="who" style="color:var(--mut)"></div><div class="dots" id="dots"></div>
+</div></section>
+
+<section id="faq"><div class="wrap rv">
+  <h2 data-t="fqt"></h2>
+  <details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+  <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
+  <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <div><h3 data-t="ct"></h3><p><a id="tel" href="#"></a></p><p><a id="mail" href="#"></a></p></div>
+  <div><h3 data-t="ft"></h3><p id="addr"></p></div>
+  <div><h3 data-t="rt"></h3><p id="pick"></p></div>
+</div><p class="copy" id="copy"></p></footer>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="Panier" aria-hidden="true">
+  <button class="x" id="close" aria-label="Fermer">×</button>
+  <h3 data-t="ot"></h3>
+  <ul class="lines" id="lines"></ul><p id="empty" style="color:var(--mut)" data-t="empty"></p>
+  <div class="bar"><i id="barfill"></i></div><p id="freemsg" style="font-size:.95rem"></p>
+  <div class="mode"><label><input type="radio" name="m" value="liv" checked> <span data-t="liv"></span></label><label><input type="radio" name="m" value="ret"> <span data-t="ret"></span></label></div>
+  <div class="row"><span data-t="fee"></span><span id="fee"></span></div>
+  <div class="row" style="font-size:1.25rem"><span data-t="tot"></span><span id="total"></span></div>
+  <label><span data-t="nm"></span><input type="text" id="nom" autocomplete="name"></label>
+  <label id="adrl"><span data-t="ad"></span><input type="text" id="adr" autocomplete="street-address"></label>
+  <p class="err" id="err" role="alert"></p>
+  <button class="btn" id="send" disabled data-t="send"></button>
+</aside>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Zaytouna","telephone":"+212670600483","email":"aamarrhizlane.82@gmail.com","description":"Huile d'olive vierge et olives de table, vente directe de la ferme.","address":{"@type":"PostalAddress","addressLocality":"Chiadma Nord, route d'Essaouira","addressCountry":"MA"}}</script>
+<script>
+/* ===== À PERSONNALISER ===== */
+const C={phone:'+212 670 600 483',wa:'212670600483',email:'aamarrhizlane.82@gmail.com',
+ addr:"Ferme Zaytouna, Chiadma Nord, route d'Essaouira, Maroc",
+ pick:{fr:'Sur rendez-vous : écrivez-nous sur WhatsApp.',en:'By appointment: message us on WhatsApp.',ar:'بموعد مسبق: راسلنا عبر واتساب.'},
+ fee:30,free:500,
+ products:[
+  {id:1,c:'h',icon:'bt',col:'#c8962a',fr:"Huile d'olive vierge",en:'Virgin olive oil',ar:'زيت زيتون بكر',sfr:'1 litre',sen:'1 litre',sar:'1 لتر',p:50},
+  {id:2,c:'h',icon:'bt',col:'#c8962a',fr:"Huile d'olive vierge",en:'Virgin olive oil',ar:'زيت زيتون بكر',sfr:'5 litres',sen:'5 litres',sar:'5 لتر',p:250},
+  {id:3,c:'o',icon:'jr',col:'#2c2a26',fr:'Olives noires',en:'Black olives',ar:'زيتون أسود',sfr:'1 kg',sen:'1 kg',sar:'1 كغ',p:20}],
+ reviews:[
+  {fr:"Une huile fruitée, la meilleure que j'ai goûtée. Livraison rapide.",en:'A fruity oil, the best I have tasted. Fast delivery.',ar:'زيت بنكهة رائعة، الأفضل الذي ذقته. توصيل سريع.',w:'Client, Marrakech'},
+  {fr:'Les olives noires sont excellentes, comme chez mes grands-parents.',en:'The black olives are excellent, just like my grandparents\' ones.',ar:'الزيتون الأسود ممتاز، مثل ما عند أجدادي.',w:'Cliente, Casablanca'},
+  {fr:'Service sérieux et prix honnête. Je commande chaque mois.',en:'Reliable service and a fair price. I order every month.',ar:'خدمة جادة وثمن معقول. أطلب كل شهر.',w:'Client, Rabat'}]};
+/* =========================== */
+
+const T={fr:{nav1:'Produits',nav2:'La ferme',nav3:'Questions',cart:'Panier',
+h1:'L\'huile d\'olive de la ferme, sans intermédiaire.',lead:'Huile vierge et olives de table, récoltées à la main et préparées par notre famille.',cta:'Commander',cta2:'Notre méthode',
+s1:'ans d\'expérience',s2:'oliviers',s3:'mois de la récolte',s3a:'Octobre',pt:'Nos produits',ps:'Choisissez vos quantités, puis envoyez la commande par WhatsApp.',all:'Tout',h:'Huile',o:'Olives',add:'Ajouter',
+prt:'De l\'arbre à la bouteille',prs:'Chaque étape est faite à la ferme, avec soin.',st1:'Récolte',sd1:'Cueillette à la main, à partir d\'octobre.',st2:'Tri',sd2:'Seules les meilleures olives sont gardées.',st3:'Pressage',sd3:'Pressées peu après la récolte pour garder le fruité.',st4:'Mise en bouteille',sd4:'Filtrée et conditionnée à la ferme.',
+w1:'Vente directe',wd1:'Pas d\'intermédiaire : le prix de la ferme.',w2:'Qualité suivie',wd2:'Huile vierge, goûtée avant chaque lot.',w3:'Livraison soignée',wd3:'Colis protégé, expédié partout au Maroc.',
+avt:'Ce que disent nos clients',fqt:'Questions fréquentes',q1:'Comment se passe la livraison ?',a1:'Nous préparons votre colis après confirmation sur WhatsApp. Livraison partout au Maroc : 30 DH, gratuite dès 500 DH.',q2:'Comment conserver l\'huile ?',a2:'À l\'abri de la lumière et de la chaleur, bouteille bien fermée.',q3:'Comment payer ?',a3:'À la livraison ou au retrait à la ferme.',
+ct:'Contact',ft:'La ferme',rt:'Retrait',ot:'Votre commande',empty:'Votre panier est vide.',liv:'Livraison',ret:'Retrait à la ferme',fee:'Frais de livraison',tot:'Total',nm:'Nom',ad:'Ville ou adresse',send:'Commander par WhatsApp',
+free:'Livraison gratuite !',more:'Plus que {n} pour la livraison gratuite.',en:'Indiquez votre nom.',ea:'Indiquez votre adresse.',free0:'Gratuit',dh:'DH'},
+ar:{nav1:'المنتجات',nav2:'المزرعة',nav3:'أسئلة',cart:'السلة',
+h1:'زيت زيتون المزرعة، بدون وسيط.',lead:'زيت زيتون بكر وزيتون المائدة، يُجنى يدويا وتحضره عائلتنا.',cta:'اطلب الآن',cta2:'طريقتنا',
+s1:'سنة من الخبرة',s2:'شجرة زيتون',s3:'موسم الجني',s3a:'أكتوبر',pt:'منتجاتنا',ps:'اختر الكميات ثم أرسل الطلب عبر واتساب.',all:'الكل',h:'الزيت',o:'الزيتون',add:'أضف',
+prt:'من الشجرة إلى القنينة',prs:'كل مرحلة تتم في المزرعة بعناية.',st1:'الجني',sd1:'قطف يدوي ابتداء من أكتوبر.',st2:'الفرز',sd2:'نحتفظ فقط بأجود الحبات.',st3:'العصر',sd3:'يُعصر بعد الجني مباشرة للحفاظ على النكهة.',st4:'التعبئة',sd4:'يُرشح ويُعبأ في المزرعة.',
+w1:'بيع مباشر',wd1:'بدون وسيط: ثمن المزرعة.',w2:'جودة مضمونة',wd2:'زيت بكر، يُذاق قبل كل دفعة.',w3:'توصيل محكم',wd3:'طرد محمي يصل إلى كل المغرب.',
+avt:'آراء زبنائنا',fqt:'أسئلة شائعة',q1:'كيف يتم التوصيل؟',a1:'نجهز طلبك بعد التأكيد على واتساب. التوصيل إلى كل المغرب: 30 درهم، ومجاني ابتداء من 500 درهم.',q2:'كيف نحفظ الزيت؟',a2:'بعيدا عن الضوء والحرارة، والقنينة مغلقة جيدا.',q3:'كيف أدفع؟',a3:'عند التوصيل أو عند الاستلام في المزرعة.',
+ct:'اتصل بنا',ft:'المزرعة',rt:'الاستلام',ot:'طلبك',empty:'سلتك فارغة.',liv:'توصيل',ret:'استلام من المزرعة',fee:'ثمن التوصيل',tot:'المجموع',nm:'الاسم',ad:'المدينة أو العنوان',send:'اطلب عبر واتساب',
+free:'التوصيل مجاني!',more:'بقي {n} للحصول على توصيل مجاني.',en:'أدخل اسمك.',ea:'أدخل عنوانك.',free0:'مجاني',dh:'د.م.'},
+en:{nav1:'Products',nav2:'The farm',nav3:'Questions',cart:'Cart',
+h1:'Olive oil straight from the farm, no middleman.',lead:'Virgin olive oil and table olives, picked by hand and prepared by our family.',cta:'Order now',cta2:'Our method',
+s1:'years of experience',s2:'olive trees',s3:'harvest month',s3a:'October',pt:'Our products',ps:'Choose your quantities, then send the order on WhatsApp.',all:'All',h:'Oil',o:'Olives',add:'Add',
+prt:'From the tree to the bottle',prs:'Every step is done on the farm, with care.',st1:'Harvest',sd1:'Picked by hand, starting in October.',st2:'Sorting',sd2:'Only the best olives are kept.',st3:'Pressing',sd3:'Pressed soon after harvest to keep the fruitiness.',st4:'Bottling',sd4:'Filtered and packed on the farm.',
+w1:'Direct sales',wd1:'No middleman: the farm price.',w2:'Consistent quality',wd2:'Virgin oil, tasted before every batch.',w3:'Careful delivery',wd3:'Protected parcel, shipped all over Morocco.',
+avt:'What our customers say',fqt:'Frequently asked questions',q1:'How does delivery work?',a1:'We prepare your parcel once you confirm on WhatsApp. Delivery anywhere in Morocco is 30 DH, free from 500 DH.',q2:'How should I store the oil?',a2:'Away from light and heat, with the bottle tightly closed.',q3:'How do I pay?',a3:'On delivery or when you collect at the farm.',
+ct:'Contact',ft:'The farm',rt:'Collection',ot:'Your order',empty:'Your cart is empty.',liv:'Delivery',ret:'Collect at the farm',fee:'Delivery fee',tot:'Total',nm:'Name',ad:'City or address',send:'Order on WhatsApp',
+free:'Free delivery!',more:'Only {n} more for free delivery.',en:'Enter your name.',ea:'Enter your address.',free0:'Free',dh:'DH'}};
+
+const $=id=>document.getElementById(id);
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let lang=(['fr','en','ar'].includes(store.get('zl'))?store.get('zl'):'fr'), cat='all', cart=store.get('zc2')||{}, rev=0;
+const t=k=>T[lang][k], num=n=>n.toLocaleString('fr-FR'), money=n=>num(n)+' '+t('dh');
+const pname=(p,l=lang)=>p[l]+' '+p['s'+l];
+
+function applyLang(){
+  document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+  $('tel').textContent=C.phone;$('tel').href='tel:'+C.phone.replace(/\s/g,'');
+  $('mail').textContent=C.email;$('mail').href='mailto:'+C.email;
+  $('addr').textContent=C.addr;$('pick').textContent=C.pick[lang];
+  $('copy').textContent='© '+new Date().getFullYear()+' Zaytouna';
+  renderGrid();renderCart();showReview();
+}
+function renderGrid(){
+  $('tabs').innerHTML=['all','h','o'].map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cat}">${t(c)}</button>`).join('');
+  $('grid').innerHTML=C.products.filter(p=>cat==='all'||p.c===cat).map(p=>`<div class="card">
+    <svg style="color:${p.col}" aria-hidden="true"><use href="#${p.icon}"/></svg>
+    <b>${p[lang]}</b><small>${p['s'+lang]}</small><span class="pr">${money(p.p)}</span>
+    <div class="qty"><button type="button" data-id="${p.id}" data-d="-1" aria-label="−">−</button><span>${cart[p.id]||0}</span><button type="button" data-id="${p.id}" data-d="1" aria-label="+">+</button></div></div>`).join('');
+}
+const mode=()=>document.querySelector('input[name=m]:checked').value;
+function calc(){const items=C.products.filter(p=>cart[p.id]),sub=items.reduce((s,p)=>s+p.p*cart[p.id],0);
+  const fee=mode()==='liv'&&sub>0&&sub<C.free?C.fee:0;return{items,sub,fee,total:sub+fee}}
+function renderCart(){
+  const{items,sub,fee,total}=calc(),n=items.reduce((s,p)=>s+cart[p.id],0);
+  $('count').textContent=n;
+  $('lines').innerHTML=items.map(p=>`<li><span>${cart[p.id]} × ${pname(p)}</span><span>${money(p.p*cart[p.id])}</span></li>`).join('');
+  $('empty').style.display=n?'none':'block';
+  $('fee').textContent=fee?money(fee):t('free0');$('total').textContent=money(total);
+  $('barfill').style.width=Math.min(100,sub/C.free*100)+'%';
+  $('freemsg').textContent=!n?'':sub>=C.free?t('free'):t('more').replace('{n}',money(C.free-sub));
+  $('adrl').style.display=mode()==='liv'?'grid':'none';$('send').disabled=!n;
+  store.set('zc2',cart);
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.c){cat=b.dataset.c;renderGrid()}
+  if(b.dataset.id){const id=+b.dataset.id;cart[id]=Math.max(0,(cart[id]||0)+(+b.dataset.d));if(!cart[id])delete cart[id];renderGrid();renderCart()}
+  if(b.dataset.r){rev=+b.dataset.r;showReview()}
+  if(b.dataset.l){lang=b.dataset.l;store.set('zl',lang);applyLang()}});
+document.querySelectorAll('input[name=m]').forEach(r=>r.addEventListener('change',renderCart));
+
+/* Panier */
+const toggle=on=>{$('drawer').classList.toggle('on',on);$('ov').classList.toggle('on',on);$('drawer').setAttribute('aria-hidden',!on)};
+$('openCart').onclick=()=>toggle(true);$('close').onclick=$('ov').onclick=()=>toggle(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
+$('send').onclick=()=>{
+  const nom=$('nom').value.trim(),adr=$('adr').value.trim(),m=mode();
+  if(!nom)return $('err').textContent=t('en');
+  if(m==='liv'&&!adr)return $('err').textContent=t('ea');
+  $('err').textContent='';
+  const{items,fee,total}=calc();
+  const txt='Bonjour Zaytouna, je souhaite commander :\n'+items.map(p=>`- ${cart[p.id]} × ${pname(p,'fr')}`).join('\n')+
+   `\nMode : ${m==='liv'?'Livraison ('+adr+')':'Retrait à la ferme'}\nFrais : ${fee} DH\nTotal : ${total} DH\nNom : ${nom}`;
+  window.open('https://wa.me/'+C.wa+'?text='+encodeURIComponent(txt),'_blank','noopener');
+};
+
+/* Avis */
+$('dots').innerHTML=C.reviews.map((_,i)=>`<button type="button" data-r="${i}" aria-label="${i+1}"></button>`).join('');
+function showReview(){const r=C.reviews[rev];$('quote').textContent='« '+r[lang]+' »';$('who').textContent=r.w;
+  document.querySelectorAll('#dots button').forEach((b,i)=>b.setAttribute('aria-current',i===rev))}
+setInterval(()=>{rev=(rev+1)%C.reviews.length;showReview()},6000);
+
+/* Animations au défilement */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+  const n=+e.target.dataset.n,t0=performance.now();
+  (function f(now){const k=Math.min(1,(now-t0)/1600);e.target.textContent=num(Math.round(n*(1-Math.pow(1-k,3))));if(k<1)requestAnimationFrame(f)})(t0)}));
+document.querySelectorAll('[data-n]').forEach(el=>cio.observe(el));
+
+applyLang();
+</script>
+</body>
+</html>
